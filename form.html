@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kişisel Bilgi Formu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <form action="">
+      <h2>Kişisel Bilgi Giriş Formu</h2>
+      <div class="row">
+        <label for="fname">Adı:</label>
+        <input type="text" id="fname" name="fname" placeholder="Yusuf Eren" required>
+      </div>
+
+      <div class="row">
+        <label for="lname" aria-placeholder="Keskin">Soyadı:</label>
+        <input type="text" id="lname" name="lname" placeholder="Göktepe"" required>
+      </div>
+
+      <div class="radio-group">
+        <label><input type="radio" name="cinsiyet" value="Erkek"> Erkek</label>
+        <label><input type="radio" name="cinsiyet" value="Kız"> Kız</label>
+      </div>
+
+      <div class="row">
+        <label for="dil">Dil Seçiniz:</label>
+        <select id="dil" name="dil">
+          <option value="">Dil Seç</option>
+          <option value="Tr">Türkçe</option>
+          <option value="İng">İngilizce</option>
+        </select>
+      </div>
+
+      <div class="checkbox-group">
+        <p>Hobiler:</p>
+        <label><input type="checkbox" name="Hobi" value="Spor"> Spor</label>
+        <label><input type="checkbox" name="Hobi" value="Müzik"> Müzik</label>
+        <label><input type="checkbox" name="Hobi" value="Tiyatro"> Tiyatro</label>
+        <label><input type="checkbox" name="Hobi" value="Film"> Film</label>
+      </div>
+
+      <input type="submit" value="Gönder" class="btn">
+    </form>
+  </div>
+
+</body>
+</html>
